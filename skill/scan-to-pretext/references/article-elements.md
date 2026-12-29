@@ -40,7 +40,8 @@ PreTeXt changes; this list was last checked on 2026-10-03 against commit `bf795a
   (two panels or more), inside one `figure` when they share a caption; `sbsgroup` for
   rows of them.  See `figures.md`.
 - Tables: `table` (`title`) around `tabular` (`row`/`cell`, `col` widths, `@halign`).
-- Text: `p`, `em`, `term` (a defined term), `q` and `sq` (double and single quotation
+- Text: `p`, `em` (emphasis), `term` (a term where it is defined, not `em`: see
+  "Defined terms" in `pitfalls.md`), `q` and `sq` (double and single quotation
   marks), `ndash`, `mdash`, `nbsp`, `ellipsis`, `fn`, `url`, lists (`ul`, `ol`, and `dl`
   with titled items; a list sits inside the `p` whose sentence introduces it; an `li`
   holds `p`s; `ol/@marker` is the first label as printed, `(a)`, `1.`, `i.`, `A`; a list
