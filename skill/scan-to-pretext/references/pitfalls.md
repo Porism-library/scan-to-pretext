@@ -49,20 +49,23 @@ New entries go under the heading they fit, one entry to a paragraph.
   it.
 - **Italic statements.**  PreTeXt sets the statement of a theorem italic itself; an `em`
   around it there turns it upright.  Leave the statement plain.
-- **Defined terms.**  A word or phrase the original sets off (italic, bold, small capitals,
-  letterspacing) at the place where it says what the word means is a `term`, not an `em`:
-  "is called a <term>limit point</term>", "By a <term>set of points</term> we mean", "is said
-  to be <term>closed</term> if".  Print shows a definition and a stressed word in the same
-  italic, so decide by the sentence, not the type.  PreTeXt and what is built on it read
-  `term` as "defined here"; an `em` loses that.
+- **Defined terms.**  A word or phrase is a `term` at the place where the text says what it
+  means, whether or not the original sets it off: "is called a <term>limit point</term>",
+  "By a <term>set of points</term> we mean", "is said to be <term>closed</term> if", and, in
+  plain type on the page, "We define a <term>group</term> to be".  Print often shows a
+  definition in the same type as its surroundings, or in the same italic as a stressed word,
+  so decide by the sentence, never by the type.  PreTeXt and what is built on it read `term`
+  as "defined here"; plain text or an `em` loses that.
+  - Before finishing a section, read it once more for definitions in plain type.  They hide in
+    "we call", "we say that", "we mean by", "is said to", "is known as", "means that", "i.e.",
+    "let ... denote the", and in "A ... is a ... which".
   - Each name given for the same thing is a `term` of its own ("<term>domain</term>, or
     <term>open continuum</term>"), and so is a name given to a theorem, equation, or method
     where it is introduced ("is known as <term>Green's function</term>").
   - Only the term goes inside, not "is called" or the rest of the sentence.  Printed
     quotation marks stay, around it: `<q><term>...</term></q>`.
-  - Inside a `definition`, the defined term is a `term` even where the original sets it in
-    the same type as its surroundings.  Elsewhere, leave a term the original does not set
-    off as plain text: PreTeXt prints a `term` in bold, which the page does not have.
+  - Not a definition: a letter or symbol being assigned ("let <m>M</m> be the maximum"), a
+    word the text uses without explaining, or a mention of a definition given elsewhere.
   - A later use of the term, a stressed word ("for <em>all</em> x"), a whole statement set
     in italic, "i.e.", and a label such as "(a)" are not `term`s.
 - **Figures numbered with theorems.**  Without `<figures distinct="yes">` in the
